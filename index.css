@@ -1,0 +1,757 @@
+body{
+    background-color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.image1{
+    height: 20px;
+    width: 20px;
+    /* padding-bottom: 30px; */
+    padding: 10px;
+}
+.image1:hover{
+    background-color: lightgray;
+    border-radius: 50%;
+    cursor: pointer;
+    color: black;
+}
+.image2{
+    height: 80px;
+    width: 80px;
+}
+input{
+    height: 30px;
+    width: 400px;
+    border: 1px solid black;
+    border-radius: 30px;
+}
+input:hover{
+    border: 1px solid blue;
+}
+.image3{
+    height: 30px;
+    width: 30px;
+}
+.image4{
+    height: 30px;
+    width: 30px;
+    background-color: lightgray;
+    border-radius: 80%;
+}
+.image4:hover{
+    background-color:gray;
+    border-radius: 80%;
+}
+.image5{
+    height: 15px;
+    width: 15px;
+}
+.ab1{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+.btn1{
+    width: 100px;
+    height: 35px;
+    border: none;
+    border-radius: 20px;
+}
+.btn1:hover{
+    background-color: lightgray;
+    border: none;
+}
+.image6{
+    height: 25px;
+    width: 25px;
+    padding: 5px;
+}
+.image6:hover{
+    background-color: lightgray;
+    border-radius: 50%;
+}
+.image7{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+.image8{
+    height: 20px;
+    width: 20px;
+    gap: 30px;
+}
+.image9{
+    height: 20px;
+    width: 20px;
+}
+.image10{
+    height: 20px;
+    width: 20px;
+}
+.image11{
+    height: 20px;
+    width: 20px;
+}
+.container1 {
+    display: flex;
+    align-items: center;
+    height: 45px;
+    gap: 20px;
+}
+
+.home {
+    flex-shrink: 0;
+}
+.Shorts{
+
+}
+.Subscription{
+
+}
+.You{
+
+}
+
+.buttons {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+    gap: 15px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    scrollbar-width:  none;
+}
+
+.buttons button {
+    flex-shrink: 0;
+    cursor: pointer;
+    border: none;
+    height: 30px;
+    font-weight: bold;
+}
+.buttons button:hover{
+    background-color: black;
+    color: white;
+}
+.buttons::-webkit-scrollbar {
+    display: none;
+}
+/* .container1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.buttons {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    white-space: nowrap;
+    flex: 1; */
+button{
+    border: 2px solid black;
+    border-radius: 5px;
+}
+.vd1 {
+    width: 350px;
+    display: block;
+    padding-left: 180px;
+    margin-top: -100px;
+    
+}
+
+.thumbnail {
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.vd1 h4 {
+    margin: 8px 0;
+}
+
+.vd1 p {
+    margin: 5px 0;
+    color: gray;
+}
+.container3{
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.thumbnail1{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd2{
+    padding-left: 350px;
+    margin: -100px;
+    width: 350px;
+}
+.vd2 h4{
+    margin: 8px 0;
+}
+.vd2 p{
+    margin: 5px 0;
+    color: gray;
+}
+.vd3{
+    padding-left: 350px;
+    margin-top: -100px;
+    width: 350px;
+}
+.vd3 h4{
+    margin: 8px 0;
+}
+.vd3 p{
+    margin: 5px 0;
+    color: gray;
+}
+.thumbnail2{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.thumbnail3{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd4{
+    padding-left: 180px;
+}
+.vd4 h4{
+    margin: 8px 0;
+}
+.vd4 p{
+    margin: 5px 0;
+    color: gray;
+}
+.thumbnail4{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd5{
+    padding-left: 130px;
+}
+.vd5 h4{
+    margin: 8px 0;    
+}
+.vd5 p{
+    margin: 5px 0;
+    color: gray;
+}
+.thumbnail5{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd6{
+    padding-left: 130px;
+}
+.vd6 h4{
+    margin: 8px 0;
+}
+.vd6 p{
+    margin: 5px 0;
+    color: gray;
+}
+.thumbnail6{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd7{
+    padding-left: 180px;
+}
+.vd7 h4{
+    margin: 8px 0;
+}
+.vd7 p{
+    margin: 5px 0;
+    color: gray;
+}
+.thumbnail7{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd8{
+    padding-left: 130px;
+}
+.vd8 h4{
+    margin: 8px 0;
+}
+.vd8 p{
+    margin: 5px 0;
+    color: gray;
+}
+.thumbnail8{
+    width: 470px;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: cover;
+    cursor: pointer;
+}
+.vd9{
+    padding-left: 130px;
+}
+.vd9 h4{
+    margin: 8px 0;
+}
+.vd9 p{
+    margin: 5px 0;
+    color: gray;
+}
+@media (max-width: 844px) {
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .image1{
+        height: 50px;
+        width: 50px;
+        /* padding-bottom: 30px; */
+        padding: 10px;
+    }
+    .image1:hover{
+        background-color: lightgray;
+        border-radius: 50%;
+        cursor: pointer;
+        color: black;
+    }
+    .image2{
+        height: 200px;
+        width: 200px;
+    }
+    input{
+        display: none;
+    }
+    .image3{
+        height: 50px;
+        width: 50px;
+        padding: 80px;
+    }
+    .image4{
+        height: 50px;
+        width: 50px;
+        background-color: lightgray;
+        border-radius: 80%;
+    }
+    .image4{
+        display: none;
+    }
+    .image4:hover{
+        background-color:gray;
+        border-radius: 80%;
+    }
+    .image5{
+        height: 15px;
+        width: 15px;
+    }
+    .ab1{
+        display: flex;
+        list-style: none;
+        gap: 15px;
+    }
+    
+    .btn1{
+        width: 150px;
+        height: 65px;
+        border: none;
+        border-radius: 40px;
+        font-weight: bold;
+        font-size: large;
+    }
+    .btn1:hover{
+        background-color: lightgray;
+        border: none;
+    }
+    .image6{
+        height: 50px;
+        width: 50px;
+        padding: 15px;
+    }
+    .image6:hover{
+        background-color: lightgray;
+        border-radius: 50%;
+    }
+    .image7{
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+        padding-top: 5px;
+    }
+    .image8{
+        height: 20px;
+        width: 20px;
+        gap: 30px;
+    }
+    .image9{
+        height: 20px;
+        width: 20px;
+    }
+    .image10{
+        height: 20px;
+        width: 20px;
+    }
+    .image11{
+        height: 20px;
+        width: 20px;
+    }
+    .container1 {
+        display: flex;
+        align-items: center;
+        height: 45px;
+        gap: 20px;
+        width: 900px;
+    }
+    
+    .home {
+        flex-shrink: 0;
+    }
+    
+    .buttons {
+        display: flex;
+        flex: 1;
+        min-width: 0;
+        gap: 15px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+        scrollbar-width:  none;
+        width: 900px;
+    }
+    
+    .buttons button {
+        flex-shrink: 0;
+        cursor: pointer;
+        border: none;
+        height: 60px;
+        font-weight: bold;
+        font-size: large;
+        border-radius: 15px;
+        padding: 10px;
+    }
+    .buttons button:hover{
+        background-color: black;
+        color: white;
+    }
+    .buttons::-webkit-scrollbar {
+        display: none;
+    }
+    button{
+        border: 2px solid black;
+        border-radius: 5px;
+    }
+    .home{
+        display: none;
+    }
+    .Shorts{
+        display: none;
+    }
+    .Subscription{
+        display: none;
+    }
+    .You{
+        display: none;
+    }
+    .vd1{
+        padding-top: 100px;
+        width: 100%;
+    }
+    .container3{
+        display: block;
+        align-items: flex-start;
+        flex-direction: column;
+        flex-wrap: wrap;
+        width: 100%;
+        /* margin-right: 370px; */
+    }
+    .vd1 {
+        width: 700px;
+        height: 400px;
+        display: block;
+        margin: 0px;
+        padding: 0px;
+        padding-left: 50px;
+        /* margin-top: -100px; */
+        margin-right:  360px;
+        
+    }
+    .thumbnail {
+        width: 100%;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    
+    .vd1 h4 {
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    
+    .vd1 p {
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .thumbnail1{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+        margin-right: 200px;
+    }
+    .vd2{
+        /* padding-left: 350px; */
+        margin: 0px;
+        padding: 0px;
+        width: 700px;
+        height: 400px;
+        padding-top: 100px;
+        margin-left: 50px;
+    }
+    .vd2 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .vd2 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .vd3{
+        padding-left: 350px;
+        margin-top: -100px;
+        width: 700px;
+        padding: 0px;
+        margin: 0px;
+        margin-top: 100px;
+        margin-left: 50px;
+    }
+    .vd3 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+    }
+    .vd3 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .thumbnail2{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .thumbnail3{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .vd4{
+        padding-left: 180px;
+        margin: 0px;
+        padding: 0px;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+    .vd4 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .vd4 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+        width: 700px    ;
+    }
+    .thumbnail4{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .vd5{
+        padding-left: 130px;
+        margin: 0px;
+        padding: 0px;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+    .vd5 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+        width: 700px;  
+    }
+    .vd5 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+        width: 700px;
+
+    }
+    .thumbnail5{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .vd6{
+        padding-left: 130px;
+        margin: 0px;
+        padding: 0px;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+    .vd6 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+        width: 700px
+    }
+    .vd6 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .thumbnail6{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .vd7{
+        padding-left: 180px;
+        padding: 0px;
+        margin: 0px;
+        margin-left: 50px;
+        margin-top: 30px;
+    }
+    .vd7 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .vd7 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .thumbnail7{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .vd8{
+        padding-left: 130px;
+        margin: 0px;
+        padding: 0px;
+        margin-top: 30px;
+        margin-left: 50px;
+    }
+    .vd8 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .vd8 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .thumbnail8{
+        width: 700px;
+        height: 400px;
+        border-radius: 10px;
+        object-fit: cover;
+        cursor: pointer;
+    }
+    .vd9{
+        padding-left: 130px;
+        margin: 0px;
+        padding: 0px;
+        margin-top: 30px;
+        margin-left: 50px;
+        margin-bottom: 30px;
+    }
+    .vd9 h4{
+        margin: 8px 0;
+        font-size: 24px;
+        font-weight: bold;
+        width: 700px;
+    }
+    .vd9 p{
+        margin: 5px 0;
+        color: gray;
+        font-size: 18px;
+        font-weight: bold;
+        width: 700px;
+    }
+}
+    
+    
